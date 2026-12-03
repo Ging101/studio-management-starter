@@ -1,35 +1,36 @@
 body {
-margin: 0;
-font-family: system-ui, sans-serif;
-background: #f6f4ee;
-color: #172b23;
+  margin: 0;
+  font-family: system-ui, sans-serif;
+  background: #f6f4ee;
+  color: #172b23;
 }
+
 .dashboard {
-width: min(92%, 960px);
-margin: 40px auto;
+  width: min(92%, 960px);
+  margin: 40px auto;
 }
 .stats {
-display: flex;
-flex-wrap: wrap;
-gap: 12px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
 }
+
 .stats article {
-flex: 1 1 150px;
-padding: 16px;
-border-radius: 12px;
-background: white;
+  flex: 1 1 150px;
+  padding: 16px;
+  border-radius: 12px;
+  background: white;
 }
+
 .stats strong { font-size: 2rem; }
-.schedule { overflow-x: auto; }
+.schedule { overflow-x: auto; }   
 .schedule table {
- width: 100%;
- border-collapse: collapse;
- background: white;
+  width: 100%;
+  border-collapse: collapse;
+  background: white;
 }
-.schedule th, .schedyle td {
- padding: 12px;
+.schedule th .schedule td {
+  padding: 12px;
  border-bottom: 1px solid #ddd;
- text-align: left;
+  text-align: left;
 }
-
-
