@@ -26,18 +26,15 @@ export default function App() {
 
       <section className="stats" aria-label="Stüdyo özeti">
         <article><strong>3</strong><p>Salon</p></article>
-        <article><strong>15</strong><p>Üye</p></article>
-        <article><strong>5</strong><p>Eğitmen</p></article>
+        <article><strong>12</strong><p>Üye</p></article>
+        <article><strong>4</strong><p>Eğitmen</p></article>
       </section>
       <section className="schedule" aria-label="Bugünün dersleri">
         <h2>Bugünün Ders Programı</h2>
         <table>
           <thead>
             <tr>
-              <th>Saat</th>
-              <th>Ders</th>
-              <th>Salon</th>
-              <th>Eğitmen</th>
+                  <th>Saat</th> <th>Ders</th> <th>Salon</th> <th>Eğitmen</th>
             </tr>
           </thead>
           <tbody>
